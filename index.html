@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Baixar o AudioLinkk Translator</title><link rel="icon" href="app.svg">
+<style>
+  :root { --fundo:#fff; --texto:#161616; --suave:#5c5c5c; --borda:#d6d6d6; --vermelho:#cc092f; }
+  @media (prefers-color-scheme: dark) { :root { --fundo:#141414; --texto:#f2f2f2; --suave:#b0b0b0; --borda:#3a3a3a; } }
+  body { margin:0; background:var(--fundo); color:var(--texto); font:17px/1.55 "Segoe UI",system-ui,sans-serif; }
+  main { max-width:680px; margin:0 auto; padding:56px 20px; }
+  img { width:88px; height:88px; }
+  h1 { font-size:34px; line-height:1.2; margin:18px 0 8px; }
+  p { margin:0 0 14px; } .suave { color:var(--suave); font-size:15px; }
+  .opcoes { display:flex; flex-wrap:wrap; gap:14px; margin:30px 0 14px; }
+  .opcoes a { flex:1 1 240px; padding:18px 20px; border:2px solid var(--borda); border-radius:8px; color:inherit; text-decoration:none; font-weight:700; font-size:19px; }
+  .opcoes small { display:block; font-weight:400; font-size:14px; color:var(--suave); }
+  .opcoes a.seu { background:var(--vermelho); border-color:var(--vermelho); color:#fff; }
+  .opcoes a.seu small { color:#fff; }
+  a { color:inherit; } a:focus-visible { outline:3px solid #ffcb00; outline-offset:3px; }
+  h2 { font-size:20px; margin:38px 0 8px; } li { margin-bottom:6px; }
+</style>
+</head>
+<body><main>
+  <img src="app.svg" alt="">
+  <h1>AudioLinkk Translator</h1>
+  <p>O Slack com tradução entre inglês e português dentro da conversa. Escolha o seu computador:</p>
+  <div class="opcoes">
+    <a id="windows" href="https://github.com/Bomani777/al-translator/releases/latest/download/AudioLinkk-Translator-Windows.exe">Instalar no Windows<small>Windows 10 ou 11</small></a>
+    <a id="mac" href="https://github.com/Bomani777/al-translator/releases/latest/download/AudioLinkk-Translator-Mac.dmg">Instalar no Mac<small>Chip Apple ou Intel</small></a>
+  </div>
+  <p class="suave">Versão 2.0.2. Não pode instalar programas? Use a <a href="https://github.com/Bomani777/al-translator/releases/latest/download/AudioLinkk-Translator-Windows-Portatil.exe">versão portátil para Windows</a>.</p>
+
+  <h2>Antes de começar</h2>
+  <p>Cada pessoa usa a sua própria chave de um serviço de tradução. Há opções gratuitas, e o programa explica como criar a chave em Configurações.</p>
+  <h2>Primeira abertura no Windows</h2>
+  <p>Se aparecer um aviso azul, clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>. Ele aparece porque o programa não tem assinatura digital.</p>
+  <h2>Primeira abertura no Mac</h2>
+  <ol>
+    <li>Abra o arquivo baixado e arraste o AudioLinkk Translator para <b>Aplicativos</b>.</li>
+    <li>Abra o programa. O Mac vai bloquear, porque ele não tem assinatura da Apple.</li>
+    <li>Vá em <b>Ajustes do Sistema → Privacidade e Segurança</b> e clique em <b>Abrir Mesmo Assim</b>.</li>
+  </ol>
+  <h2>Atualizações</h2>
+  <p>No Windows instalado, o programa se atualiza sozinho. No Mac e na versão portátil, ele avisa e traz você de volta a esta página.</p>
+  <p class="suave">Desenvolvido por Tomas Garcia.</p>
+</main>
+<script>
+  const eMac = /Mac/.test(navigator.userAgent) && !/iPhone|iPad/.test(navigator.userAgent);
+  const id = eMac ? "mac" : /Windows/.test(navigator.userAgent) ? "windows" : "";
+  if (id) document.getElementById(id).classList.add("seu");
+</script>
+</body></html>
